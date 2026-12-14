@@ -16,10 +16,10 @@ I build web products end to end, from the database to the interface, with busine
 ## Tech stack
 
 - **Languages:** TypeScript, JavaScript, C#, Python, SQL
-- **Front end:** React, Next.js, Tailwind CSS, shadcn/ui, Bootstrap
+- **Front end:** React, Redux, Next.js, Tailwind CSS, shadcn/ui, Bootstrap
 - **Back end:** ASP.NET, Entity Framework Core, REST APIs, Flask, Node.js, Drizzle ORM, Supabase
 - **Databases:** PostgreSQL, SQL Server, SQLite, MySQL, MongoDB
-- **Cloud and tools:** Docker, GitHub Actions, AWS, Azure, Vercel, Git
+- **Cloud and tools:** Docker, GitHub Actions, AWS, Azure, Vercel, Netlify, Git, Lucidchart
 
 ## Contact
 
